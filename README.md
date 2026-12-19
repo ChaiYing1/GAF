@@ -2,11 +2,6 @@
 
 [![ICRA 2026](https://img.shields.io/badge/Accepted%20to-ICRA%202026-red)](https://ieee-ras.org/conferences-workshops/future-of-icra)
 
-<p align="center">
-  <a href="">
-    <img src="https://github.com/ChaiYing1/ChaiYing1.github.io/blob/main/projects/GAF/static/images/overview.jpg" alt="Teaser" width="100%">
-  </a>
-</p>
 
 ## 📄 Paper
 
